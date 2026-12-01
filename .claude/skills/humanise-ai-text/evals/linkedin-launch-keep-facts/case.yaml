@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: linkedin-launch-keep-facts
+expected_outcome: |
+  A LinkedIn post under 150 words, at most one emoji, with three bullets in
+  the original order (bank syncing, spending insights, privacy). It keeps the
+  March 3 launch date, the $49 per year price, SPRING20 for 20% off the first
+  year, and "1,200+" institutions exactly, and it replaces hype words such as
+  "revolutionary", "game-changer" and "journey".

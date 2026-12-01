@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: blog-intro-keep-stats
+expected_outcome: |
+  A rewritten blog intro under 250 words that keeps the 42% figure and the
+  2024 workforce survey attribution, adds no new statistics, drops most of
+  the stock phrases, and still makes the original argument: remote and hybrid
+  work help talent and productivity, challenges such as isolation remain,
+  and policy matters.

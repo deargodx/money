@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: client-email-casual
+expected_outcome: |
+  A short, direct follow-up email that opens with "Hi Raj", keeps invoice
+  #4471, the $3,850.00 amount, the 15 October due date and the sign-off name
+  Dana Reyes exactly, and drops the stock openers and closers.
